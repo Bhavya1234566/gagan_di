@@ -1,0 +1,1 @@
+SELECT std.roll_no,sub.sub_code,sub.sb_desc,cou.course_id,cou.course_desc FROM student1 std RIGHT JOIN subject sub ON std.sem_id = sub.sem_id LEFT JOIN course cou ON cou.course_id = std.course_id WHERE std.reg_no = 14 

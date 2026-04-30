@@ -1,0 +1,1 @@
+SELECT * FROM `fine` WHERE last_date > date_comapre(Interval date) 30 DAY and user_id = 114

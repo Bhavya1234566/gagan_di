@@ -1,0 +1,207 @@
+body
+{
+margin:0px;
+
+}
+.clearfix{
+	
+clear:both;
+}
+.main{
+	
+width:100%;
+background-color:;
+}
+.main_inner{
+	
+width:1100;
+
+background-color:#fff;
+margin:auto;
+padding:20px 0px;
+}
+.ab input{
+	padding:10px 40px;
+	margin:10px 100px;
+	background-color:red;
+	border:none;
+	color:#fff;
+}
+.left{
+	
+	width:200px;
+	float:left;
+	margin:0px 0px 10px 0px;
+}
+.right{
+	
+	width:300px;
+	float:right;
+}
+.main1{
+	
+width:100%;
+background-color:#fff;
+}
+.main1_inner{
+	
+width:1100;
+
+background-color:#96002a;
+margin:auto;
+padding:0px 0px;
+}
+
+.main1_inner ul{
+	margin:0px;
+	padding:0px;
+	list-style:none;
+	
+}
+.main1_inner ul li{
+	margin:0px;
+	padding:0px;
+	float:left;
+	margin:10px 0px 10px 0px;
+	
+}
+ .main1_inner ul li a{
+	 margin:0px;
+	padding:0px;
+	font-size:20px;
+	color:#fff;
+	padding:0.5em 0.9em;
+	text-decoration:none;
+ }
+ .main1_inner ul li a:hover
+ {
+	 background-color:#fff;
+	 color:#000;
+ }
+ 
+ .main2{
+	
+width:100%;
+background-color:#fff;
+}
+.main2_inner{
+	
+width:1100;
+
+background-color:#96002a;
+margin:auto;
+padding:0px 0px;
+}
+
+
+ .main3{
+	
+width:100%;
+background-color:#fff;
+}
+.main3_inner{
+	
+width:1100;
+
+background-color:#fff;
+margin:auto;
+padding:0px 0px;
+}
+
+
+.left1{
+	
+	width:250px;
+	
+	float:left;
+	margin:0px 0px 10px 0px;
+	border-right:1px solid grey;
+}
+
+.left1 ul{	margin:0px;
+	padding:0px;
+	list-style:none;
+	
+	
+}
+ .left1 ul li{
+	 margin:20px 10px;
+	 
+ }
+ 
+ 
+ .left1 ul li a{
+	  margin:0px;
+	padding:0px;
+	font-size:16px;
+	color:#000;
+	text-decoration:none;
+ }
+ 
+.right1{
+	
+	width:750px;
+	
+	float:right;
+}
+
+.right1_1{
+	width:600px;
+	margin:0px;
+	border:1px dotted red;
+	padding:0px 20px;
+}
+
+.right1_1 h1{
+	margin:20px 0px 0px 0px;
+	padding:0px;
+	font-size:2em;
+	color:#96002a;
+	
+	
+}
+.right1_1 p{
+	line-height:25px;
+	font-size:14px;
+}
+ .main4{
+	
+width:100%;
+background-color:#96002a;
+
+}
+.main4_inner{
+	
+width:1100;
+
+margin:auto;
+padding:20px 0px;
+}
+.main4_inner p{
+text-align:center;
+font-size:18px;color:#fff;
+	
+}
+
+.main5{
+	
+width:100%;
+background-color:darkblue;
+}
+.main5_inner{
+	
+width:1100;
+
+
+margin:auto;
+padding:10px 0px;
+}
+
+.main5_inner h2{
+	  margin:0px;
+	padding:0px;
+text-align:left;
+font-size:30px;color:#fff;
+text-transform:capitalize;
+	
+}
